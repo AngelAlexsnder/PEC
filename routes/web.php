@@ -11,6 +11,6 @@ Route::get('/escolar', function () {
     return view('escolar');
 })->name('escolar');
 
-Route::get('/chalco', function () {
-    return view('chalco');
-})->name('chalco');
+Route::get('/pais', function () {
+    return view('pais');
+})->name('pais');
