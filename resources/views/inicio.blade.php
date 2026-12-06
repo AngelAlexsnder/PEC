@@ -76,11 +76,21 @@
         .tarjeta-flex {
             flex-direction: column-reverse;
             align-items: stretch;
+            gap: 16px;
         }
 
         .espacio-imagen {
-            width: 150%;
-            height: 200px;
+            width: 100%;
+            height: 210px;
+            padding: 10px;
+        }
+
+        .espacio-imagen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
         }
     }
 </style>

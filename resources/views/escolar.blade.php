@@ -102,12 +102,34 @@
             border-radius: 8px;
             display: block;
         }
+
+        @media (max-width: 650px) {
+            .tarjeta-flex {
+                flex-direction: column-reverse;
+                align-items: stretch;
+                gap: 16px;
+            }
+
+            .espacio-imagen {
+                width: 100%;
+                height: 210px;
+                padding: 10px;
+            }
+
+            .espacio-imagen img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 8px;
+                display: block;
+            }
+        }
     </style>
 
     <div class="intro-seccion">
         <h2>Reforestación en el CBTa</h2>
         <p> La reforestación escolar consiste en plantar, proteger y dar seguimiento a árboles dentro o en las inmediaciones del plantel para crear patios más frescos, fortalecer la cultura ambiental y convertir el entorno educativo en un laboratorio vivo para los estudiantes.<br>
-        El CBTA No. 35 "Leona Vicario" realiza jornadas de reforestación, prácticas de campo y talleres ambientales tanto en su plantel principal en Valle de Chalco como en su extensión de La Magdalena Contreras
+            El CBTA No. 35 "Leona Vicario" realiza jornadas de reforestación, prácticas de campo y talleres ambientales tanto en su plantel principal en Valle de Chalco como en su extensión de La Magdalena Contreras
         </p>
     </div>
 

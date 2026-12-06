@@ -1,15 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
+
 <body>
-@extends('plantilla')
+    @extends('plantilla')
 
-@section('titulo', 'Reforestación en el Estado de México')
+    @section('titulo', 'Reforestación en el Estado de México')
 
-@section('contenido')
+    @section('contenido')
     <style>
         .intro-seccion {
             margin-bottom: 24px;
@@ -98,6 +100,15 @@
             .espacio-imagen {
                 width: 100%;
                 height: 210px;
+                padding: 10px;
+            }
+
+            .espacio-imagen img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 8px;
+                display: block;
             }
         }
     </style>
@@ -198,6 +209,7 @@
             </div>
         </div>
     </div>
-@endsection
+    @endsection
 </body>
+
 </html>
